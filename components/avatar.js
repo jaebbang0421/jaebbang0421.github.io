@@ -16,8 +16,8 @@ const Avatar = () => {
   return (
     <Box
       flex="none"
-      w="108px"
-      h="108px"
+      w="140px"
+      h="140px"
       borderRadius="full"
       borderWidth="2px"
       borderColor="text"
@@ -28,7 +28,7 @@ const Avatar = () => {
       bg="surface"
       fontFamily="heading"
       fontWeight={800}
-      fontSize="1.8rem"
+      fontSize="2.2rem"
       color="muted"
     >
       JY
