@@ -13,7 +13,7 @@ const PubCard = ({ pub, me }) => {
     <Grid
       id={pub.id}
       templateColumns={['1fr', '260px 1fr']}
-      gap={[2.5, 4.5]}
+      gap={[4, 7]}
       p={3.5}
       mx={-3.5}
       borderRadius="12px"
